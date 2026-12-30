@@ -1,0 +1,45 @@
+# Research data and generated reports
+/data/
+/reports/
+/output/
+/outputs/
+/audit/
+/logs/
+/tmp/
+
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Virtual environments
+.venv/
+.venv_*/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archives and generated files
+*.zip
+*.pkl
+*.joblib
+*.log
+*.bak
+/.gitignore.txt
+/api_key.txt
